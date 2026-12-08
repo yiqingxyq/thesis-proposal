@@ -95,7 +95,9 @@ We study both the choice of training tasks and the properties of training trajec
 
 Even with these advances, coding agents must master a broad combination of abilities, and their performance in individual abilities may remain limited. We therefore explore training small auxiliary critic models that specialize in a single ability to assist larger models. We first demonstrate this approach in factual text generation, then extend it to high-level planning for coding agents. Specifically, through supervised fine-tuning and preference optimization, we train critic models that provide guidance at inference time and substantially improve larger coding agents’ performance.
 
-Together, this thesis aims to design training data specifications, build scalable training environments, and develop auxiliary models for coding agents.
+Together, this thesis constructs scalable environments for training future models, provides insights into how training data specifications affect agent performance for the community, and establish practical settings for developing effective and cost-efficient auxiliary models for coding agents.
+
+% Together, this thesis aims to design training data specifications, build scalable training environments, and develop auxiliary models for coding agents.
 \end{abstract}
 
 % \begin{acknowledgments}
@@ -147,69 +149,80 @@ This enables them to assist with more complex tasks such as feature implementati
 Although coding agents have shown strong performance on recent benchmarks that simulate real-world scenarios, there remains substantial room to improve both the effectiveness and feasibility of coding agent training.
 We identify several fundamental challenges as follows:
 
-\start{The High Cost of Constructing Training Data}
+\start{Constructing Training Data Requires Significant Effort}
 Although the scale of training data has been shown to be a major factor in coding agent performance~\cite{swe-smith}, constructing such data remains highly expensive.
 One major bottleneck is the construction of training environments that serve as abstractions of real-world coding setups, which typically involve docker environments with all required external packages installed, test suites for major features in a codebase, etc. 
 Given the current state of LLM capacity, this process still demands substantial human or agent effort~\cite{swe-smith}.
 Such resources are particularly scarce in academia, where the engineering, computational, human, and financial resources are often limited, hindering the development of systematic research on coding agent training.
 
-\start{The Difficulty of Handling Diverse Use Cases Simutaneously}
-In real-world deployment, coding agents must operate across diverse tasks and scenarios, and can be paired with different tools, execution harnesses, and inference-time techniques.
-However, most existing open-sourced post-training datasets still focuses on training agents for a single task under a fixed inference setting and with a predefined set of tools, which does not reliably generalize to other settings~\cite{swe-play}.
-What still remains underexplored is how well skills transfer across these dimensions and how such transferability can be improved.
-Such lack of understanding creates a significant gap between current coding agent research and practical real-world applications.
+\start{The Science of Coding Agent Training is Still Evolving}
+Despite rapid advances in coding agents, we still lack a principled understanding of what makes their training data effective. 
+On the one hand, coding agents are trained on complex, heterogeneous data, encompassing diverse data sources, executable environments, reward signals, and interaction trajectories. 
+On the other hand, their downstream applications are also complex, involving long-horizon tasks, diverse scenarios, and multidimensional, sometimes conflicting objectives. 
+These complexities make it difficult to establish systematic relationships between individual properties of training data and their impact on specific downstream capabilities. 
+Consequently, designing effective training data for coding agents remains a fundamental open research challenge.
 
-\start{The Performance Saturation with Respect to Data Scale}
-Even if the first two challenges are addressed, empirically, we observe that for a specific model, especially the one with limited size (e.g., Qwen2.5Coder-7B and 14B~\cite{qwen25coder}), increasing the size of training data yields little or no further gain after a certain point~\cite{swe-smith,R2EGym}.
-To better understand this limitation, we break down the abilities required for coding agent training into high-level planning (producing intermediate steps about what should be done and in what order) and low-level implementation (generating concrete executable actions to perform the intermediate steps).
-An example of high-level planning is decomposing the function localization task into discovering the repository structure, localizing relevant files, and locating the relevant functions inside the candidate files.
-An example of low-level implementation is using the ``file-editing'' tool to generate code patches with no errors and retries.
-Our analysis suggests that high-level planning remains a major bottleneck: even after training, there is still a substantial gap between these models and frontier models such as Claude Sonnet 4.6~\cite{claude46}.
-Although increasing the size of the base model can raise the performance ceiling, it also requires more computational resources, which is particularly limited in academia.
+\start{Strong Coding Agents Can Still Have Weak Individual Capabilities}
+Coding agents are optimized for the combination of multiple capabilities, yet each individual capability could still remain suboptimal. 
+These capabilities range from high-level planning, which involves decomposing complex tasks and formulating problem-solving strategies, to low-level implementation, which involves translating those strategies into executable agent actions. 
+Recent studies suggest that even strong pretrained models can struggle with high-level planning despite their advanced coding and reasoning capabilities~\cite{kwa2025measuring,correa2025planning}. 
+This uneven development of capabilities makes it challenging to simultaneously optimize all the abilities required by a single coding agent system.
 
-In this thesis, we aim to mitigate the three challenges by (1) constructing scalable training data, (2) improving the generalizability of coding agents, and (3) training critic models to assist coding agents.
+
+In this thesis, we aim to mitigate the three challenges by (1) constructing scalable training data, (2) understanding the influence of training data, and (3) training small auxiliary models to assist larger coding agents.
+
+
+
 
 \section{Thesis Overview}
-This thesis contains three parts targeting the three above challenges, respectively.
+This thesis presents three complementary directions to address these three challenges: constructing scalable training environments at an appropriate level of abstraction, designing training data specifications based on the abilities that coding agents need to learn, and training small auxiliary models that specialize in a single ability to assist the main coding agent.
 
-\start{Part 1: Coding Agent Training with Scalable Synthetic Data}
-As abstractions of real-world coding setups, training environments are typically complex and require substantial human or agent effort to construct.
-In our work, we aim to find an appropriate level of abstraction for training environments.
-Specifically, inspired by our work that investigates the abstraction level of training data for code translation~\cite{cmtrans}, which is published in \textcolor{aquablue}{\textbf{EMNLP Findings 2023}}, we identify the execution support for the entire codebase to be the major bottleneck of training environment construction, and explore training settings that avoid code execution or only require execution for a particular module in the codebase.
-This simplifies the construction of training environments while preserving training effectiveness~\cite{repost}. This work is published in \textcolor{aquablue}{\textbf{COLM 2025}}.
+Part~\ref{part:scalability} aims to construct scalable training environments. Inspired by \autoref{chap:cmtrans}, which investigates the level of abstraction of training data for code translation~\cite{cmtrans}, \autoref{chap:repost} constructs coding agent training environments that support execution through a separate evaluation script outside the codebase. These environments are easy to construct and effective for training~\cite{repost}.
 
-\start{Part 2: Training Coding Agents that Generalize across Tasks}
-Most existing open-sourced coding agent post-training datasets only focus on a single task, which does not reliably generalize to other tasks.
-In our work, we open a direction of training coding agents that generalize across tasks.
-Specifically, we conduct systematic analyses on the commonalities shared across diverse downstream coding tasks, and design synthetic training tasks that can generalize across tasks.
-The work has been accepted to \textcolor{aquablue}{\textbf{ICML 2026}}.
-In the \textbf{\textcolor{treegreen}{proposed work}}, we take a step forward and analyze the exact trajectory behaviors (including problem-solving strategies and concrete actions) that are transferrable across tasks. Then we propose a data selection method based on such desired behaviors beyond task success.
+While Part~\ref{part:scalability} constructs training data under a fixed set of specifications, Part~\ref{part:generalizability} investigates how to design these specifications to improve downstream performance. Specifically, \autoref{chap:hybrid-gym} develops principles for effective training task design~\cite{hybrid-gym}, and \autoref{chap:effective-analysis} discovers properties of training trajectories that influence training outcomes~\cite{catradar}. Both approaches involve identifying and analyzing the individual abilities that coding agents need to learn.
 
-\start{Part 3: Training Critic Models to Assist Coding Agent}
-While the first two parts aim to improve the effectiveness of coding agent training, empirically, we still observe that the performance satuates with respect to data scale after a certain point, and the high-level planning ability remains a major bottleneck.
-To address this limitation, in our work, we develop critic models that provide guidance to the coding agent at inference time.
-While the main coding agent is trained to jointly balance multiple abilities, including high-level planning and low-level implementation, the critic model is specialized for planning.
-Since the optimum for jointly optimizing multiple abilities does not necessarily align with the optimum for planning, training a specialized critic model may lead to stronger planning performance and, in turn, more effective guidance for the coding agent.
-We first show that the high-level idea of ``training a specialized model to provide guidance to the main model'' can be beneficial in general NLP tasks such as factuality generation~\cite{fence} in an \textcolor{aquablue}{\textbf{ACL 2025}} paper.
-Then in the \textbf{\textcolor{treegreen}{proposed work}}, we apply this idea to coding agent training and train critic models to assist coding agents in inference.
-We show that there is a large room of improvement for training critic models for coding agents, and propose a recipe to train critic models.
+With Part~\ref{part:scalability} and Part~\ref{part:generalizability} focusing on training the coding agent itself, Part~\ref{part:usage} further improves system performance by training small auxiliary models to assist the main coding agent. \autoref{chap:fence} demonstrates the effectiveness of training a critic model specialized in factuality evaluation to assist text generators~\cite{fence}. Building on this approach, \autoref{chap:critique-training} extends the idea to the coding domain by training a critic model specialized in high-level planning to assist coding agents~\cite{steer}.
 
-\newpage
-\section{Proposed Timeline}
+% This thesis contains three parts targeting the three above challenges, respectively.
 
-\begin{figure}[h!]
-    \centering
-    \begin{tikzpicture}
+% \start{Part 1: Coding Agent Training with Scalable Synthetic Data}
+% As abstractions of real-world coding setups, training environments are typically complex and require substantial human or agent effort to construct.
+% In our work, we aim to find an appropriate level of abstraction for training environments.
+% Specifically, inspired by our work that investigates the abstraction level of training data for code translation~\cite{cmtrans}, which is published in \textcolor{aquablue}{\textbf{EMNLP Findings 2023}}, we identify the execution support for the entire codebase to be the major bottleneck of training environment construction, and explore training settings that avoid code execution or only require execution for a particular module in the codebase.
+% This simplifies the construction of training environments while preserving training effectiveness~\cite{repost}. This work is published in \textcolor{aquablue}{\textbf{COLM 2025}}.
+
+% \start{Part 2: Training Coding Agents that Generalize across Tasks}
+% Most existing open-sourced coding agent post-training datasets only focus on a single task, which does not reliably generalize to other tasks.
+% In our work, we open a direction of training coding agents that generalize across tasks.
+% Specifically, we conduct systematic analyses on the commonalities shared across diverse downstream coding tasks, and design synthetic training tasks that can generalize across tasks.
+% The work has been accepted to \textcolor{aquablue}{\textbf{ICML 2026}}.
+% In the \textbf{\textcolor{treegreen}{proposed work}}, we take a step forward and analyze the exact trajectory behaviors (including problem-solving strategies and concrete actions) that are transferrable across tasks. Then we propose a data selection method based on such desired behaviors beyond task success.
+
+% \start{Part 3: Training Critic Models to Assist Coding Agent}
+% While the first two parts aim to improve the effectiveness of coding agent training, empirically, we still observe that the performance satuates with respect to data scale after a certain point, and the high-level planning ability remains a major bottleneck.
+% To address this limitation, in our work, we develop critic models that provide guidance to the coding agent at inference time.
+% While the main coding agent is trained to jointly balance multiple abilities, including high-level planning and low-level implementation, the critic model is specialized for planning.
+% Since the optimum for jointly optimizing multiple abilities does not necessarily align with the optimum for planning, training a specialized critic model may lead to stronger planning performance and, in turn, more effective guidance for the coding agent.
+% We first show that the high-level idea of ``training a specialized model to provide guidance to the main model'' can be beneficial in general NLP tasks such as factuality generation~\cite{fence} in an \textcolor{aquablue}{\textbf{ACL 2025}} paper.
+% Then in the \textbf{\textcolor{treegreen}{proposed work}}, we apply this idea to coding agent training and train critic models to assist coding agents in inference.
+% We show that there is a large room of improvement for training critic models for coding agents, and propose a recipe to train critic models.
+
+% \newpage
+% \section{Proposed Timeline}
+
+% \begin{figure}[h!]
+%     \centering
+%     \begin{tikzpicture}
     
-    \setcounter{timelineitem}{0}
-    \timelineentry{May 2026}{Thesis Proposal}
-    \timelineentry{May 2026 -- Jun 2026}{Submit Proposed Work I (\autoref{chap:critique-training}) to EMNLP 2026}
-    \timelineentry{May 2026 -- Sept 2026}{Submit Proposed Work II (\autoref{chap:effective-analysis}) to ICLR 2027}
-    \timelineentry{Sept 2026 -- Oct 2026}{Keep Exploring Proposed Work I (\autoref{chap:critique-training})}
-    \timelineentry{Oct 2026 -- May 2027}{Thesis Writing and Job Search}
-    \timelineentry{May 2027}{Thesis Defense}
-\end{tikzpicture}
-\end{figure}
+%     \setcounter{timelineitem}{0}
+%     \timelineentry{May 2026}{Thesis Proposal}
+%     \timelineentry{May 2026 -- Jun 2026}{Submit Proposed Work I (\autoref{chap:critique-training}) to EMNLP 2026}
+%     \timelineentry{May 2026 -- Sept 2026}{Submit Proposed Work II (\autoref{chap:effective-analysis}) to ICLR 2027}
+%     \timelineentry{Sept 2026 -- Oct 2026}{Keep Exploring Proposed Work I (\autoref{chap:critique-training})}
+%     \timelineentry{Oct 2026 -- May 2027}{Thesis Writing and Job Search}
+%     \timelineentry{May 2027}{Thesis Defense}
+% \end{tikzpicture}
+% \end{figure}
 
 
 
@@ -341,23 +354,13 @@ Compared to other direct approaches, our approach is more flexible and generaliz
 \input{part_usage}
 
 \chapter{Conclusion}
-This thesis aims to build synthetic training data for coding agents to resolve the three fundamental challenges: the high cost of constructing training data, the difficulty of handling diverse use cases simultaneously, and the performance saturation with respect to data scale.
+This dissertation investigates three complementary directions for improving coding agents through synthetic data: constructing scalable training data, understanding what makes training data effective, and training specialized auxiliary models to assist coding agents.
 
-In \autoref{part:scalability}, we begin by improving the scalability of training data by finding an appropriate level of abstraction for training environments, with the goal of simplifying the data construction process while preserving effectiveness.
-We provide a successful approach that simplifies the process of external package installation while remaining effective.
-Building on this lightweight environment construction process, in \autoref{part:generalizability}, we extend the scope to general-purpose coding agent training and we aim to conduct systematic analyses on the generalizability of coding agents across different tasks. We start with developing the principles for designing synthetic training tasks for task generalization.
-Finally, in \autoref{part:usage}, towards the empirical observation that the performance satuates with respect to data scale after a certain point, with high-level planning ability remaining a major bottleneck, we aim to raise the performance ceiling by training a critic model that specializes in planning to assist the coding agent. We motivate this approach by showing that critic model training can be effective in general NLP tasks such as factuality generation.
+In \autoref{part:scalability}, we address the cost of constructing training environments that abstract real-world coding setups. Supporting execution and unit testing across an entire repository can require substantial human or agent effort. By finding an appropriate level of abstraction for these environments, we simplify their construction while preserving training effectiveness.
 
-For the next steps, we will continue the research on \autoref{part:generalizability} and \autoref{part:usage} by completing the two proposed works in \autoref{chap:effective-analysis} and \autoref{chap:critique-training}.
-Specifically, for Proposed Work I (\autoref{part:usage}), we will verify that the characteristics we find indeed affect the overall performance (\autoref{sec:critique-analysis}) and construct SFT data targeting the beneficial or distracting characteristics we find (\autoref{sec:critique-advanced-sft}). 
-Meanwhile, we will write the research paper and we aim to submit the paper to EMNLP 2026, where the deadline is in May 25, 2026.
-After we submit the paper for Proposed Work II, we will keep exploring the potential to improve the critic model by constructing DPO data (\autoref{sec:critique-dpo}), which approximately takes one month.
+In \autoref{part:generalizability}, we move beyond scaling data under a given set of specifications to investigate how those specifications affect downstream performance. We study both the choice of training tasks and the properties of training trajectories. We develop principles for synthetic task design that enable agents to generalize to diverse downstream tasks absent from training. We also show that successful trajectories for the same tasks can differ substantially in training effectiveness, and develop an automated method to identify trajectory properties that can guide improvements to training data.
 
-As for Proposed Work II (\autoref{part:generalizability}), we will start with discovering the key agent behaviors by comparing the training trajectories generated by a frontier model, Claude-Sonnet-3.7, and a weaker model, Qwen2.5Coder-32B, with our categorization of agent behaviors proposed in \autoref{catradar:sec:distinct-behaviors}. The effectiveness of the key behaviors will be verified with controlled experiments proposed in \autoref{catradar:sec:controlled-exp}. 
-We aim to finish this stage by the end of July 2026. We will iteratively discover the key agent behaviors and verify their effectiveness. The discovery process is automated with an LLM agent, and the verification process is conducted with manually designed controlled experiments. We approximately need 3-4 days to complete the controlled experiment design, conduct the experiment, run training, and run evaluation for each candidate behavior.
-Then we will extend the analysis to multiple training and evaluation tasks and multiple teacher model pairs as proposed in \autoref{catradar:sec:analysis-results}. We aim to finish this stage by the end of August 2026. We will then wrap up the experiment results and write a research paper. We aim to submit the paper to ICLR 2027, where the deadline is September 24, 2026.
-
-After submitting the two papers, I will spend the remaining time on thesis writing and job search. I aim to defend the thesis in May 2027.
+In \autoref{part:usage}, we address the limitations of individual abilities within agents that must master a broad combination of capabilities. We train small auxiliary critic models that specialize in a single ability and provide guidance to larger models at inference time. We first demonstrate this approach in factual text generation, then extend it to high-level planning for coding agents. Through supervised fine-tuning and preference optimization, we train planning critics that substantially improve larger coding agents' performance.
 
 \input{part_appendices}
 

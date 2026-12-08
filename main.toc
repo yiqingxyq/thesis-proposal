@@ -1,79 +1,76 @@
 \contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
 \contentsline {section}{\numberline {1.1}Thesis Overview}{3}{section.1.1}%
-\contentsline {section}{\numberline {1.2}Proposed Timeline}{5}{section.1.2}%
-\contentsline {chapter}{\numberline {2}Literature Review}{6}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Coding Agent Overview}{6}{section.2.1}%
-\contentsline {subsection}{\numberline {2.1.1}Benchmarks for Coding Agents}{6}{subsection.2.1.1}%
-\contentsline {subsection}{\numberline {2.1.2}Coding Agent Infrastructure}{7}{subsection.2.1.2}%
-\contentsline {subsection}{\numberline {2.1.3}Training Paradigms for Coding Agent}{8}{subsection.2.1.3}%
-\contentsline {section}{\numberline {2.2}Scalable Coding Agent Post-Training}{8}{section.2.2}%
-\contentsline {section}{\numberline {2.3}Coding Agent Pre-Training}{9}{section.2.3}%
-\contentsline {section}{\numberline {2.4}Improving the High-level Planning Ability of Coding Agents}{10}{section.2.4}%
-\contentsline {part}{I\hspace {1em}Training Coding Agents with Scalable Synthetic Data}{12}{part.1}%
-\contentsline {chapter}{\numberline {3}Constructing Scalable Code Translation Training Data with Comparable Corpora and Multiple References}{14}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Introduction}{14}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Methodology}{17}{section.3.2}%
-\contentsline {subsection}{\numberline {3.2.1}Problem Formulation}{17}{subsection.3.2.1}%
-\contentsline {subsection}{\numberline {3.2.2}Training on Comparable Corpora}{18}{subsection.3.2.2}%
-\contentsline {subsection}{\numberline {3.2.3}Finetuning with Multiple References}{20}{subsection.3.2.3}%
-\contentsline {section}{\numberline {3.3}Results}{20}{section.3.3}%
-\contentsline {subsection}{\numberline {3.3.1}Experimental Setup}{21}{subsection.3.3.1}%
-\contentsline {subsection}{\numberline {3.3.2}Main results}{22}{subsection.3.3.2}%
-\contentsline {subsection}{\numberline {3.3.3}Performance Analysis}{23}{subsection.3.3.3}%
-\contentsline {subsection}{\numberline {3.3.4}Influence of Comparable Corpora}{24}{subsection.3.3.4}%
-\contentsline {subsection}{\numberline {3.3.5}Influence of Multiple References}{26}{subsection.3.3.5}%
-\contentsline {subsection}{\numberline {3.3.6}Hyper-parameter analysis}{27}{subsection.3.3.6}%
-\contentsline {subsection}{\numberline {3.3.7}Case Studies}{27}{subsection.3.3.7}%
-\contentsline {chapter}{\numberline {4}Constructing Scalable Coding Agent Training Environments with Sandbox Testing}{29}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Introduction}{29}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Methodology}{31}{section.4.2}%
-\contentsline {subsection}{\numberline {4.2.1}Repository and Function Curation}{32}{subsection.4.2.1}%
-\contentsline {subsection}{\numberline {4.2.2}Sandboxing: Key to Environment Setup}{32}{subsection.4.2.2}%
-\contentsline {subsection}{\numberline {4.2.3}Test Generation}{34}{subsection.4.2.3}%
-\contentsline {subsection}{\numberline {4.2.4}Quality Control and Filtering}{35}{subsection.4.2.4}%
-\contentsline {section}{\numberline {4.3}Resulting Datasets: \textsc {RepoST-Train}\xspace and \textsc {RepoST-Eval}\xspace }{36}{section.4.3}%
-\contentsline {subsection}{\numberline {4.3.1}Quality Verification with Human Study}{37}{subsection.4.3.1}%
-\contentsline {section}{\numberline {4.4}Code Generation Training Experiments}{38}{section.4.4}%
-\contentsline {subsection}{\numberline {4.4.1}Experimental Setup}{39}{subsection.4.4.1}%
-\contentsline {subsection}{\numberline {4.4.2}Experimental Results}{40}{subsection.4.4.2}%
-\contentsline {section}{\numberline {4.5}Coding Agent Training Experiments}{41}{section.4.5}%
-\contentsline {subsection}{\numberline {4.5.1}Experimental Setup}{41}{subsection.4.5.1}%
-\contentsline {subsection}{\numberline {4.5.2}Experimental Results}{42}{subsection.4.5.2}%
-\contentsline {part}{II\hspace {1em}Understanding What Makes Coding Agent Training Data Effective}{44}{part.2}%
-\contentsline {chapter}{\numberline {5}Constructing Effective Synthetic Tasks for Training Coding Agents}{46}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Introduction}{46}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Methodology}{48}{section.5.2}%
-\contentsline {subsection}{\numberline {5.2.1}Analysis of Coding Agent Task Transferability}{49}{subsection.5.2.1}%
-\contentsline {subsection}{\numberline {5.2.2}Principles for Training Task Design}{51}{subsection.5.2.2}%
-\contentsline {subsection}{\numberline {5.2.3}\textsc {Hybrid-Gym}\xspace Tasks}{51}{subsection.5.2.3}%
-\contentsline {subsection}{\numberline {5.2.4}Verification of \textsc {Hybrid-Gym}\xspace Tasks}{53}{subsection.5.2.4}%
-\contentsline {section}{\numberline {5.3}Results}{54}{section.5.3}%
-\contentsline {subsection}{\numberline {5.3.1}Experimental Setup}{54}{subsection.5.3.1}%
-\contentsline {subsection}{\numberline {5.3.2}Main Results}{55}{subsection.5.3.2}%
-\contentsline {subsection}{\numberline {5.3.3}Detailed Results}{57}{subsection.5.3.3}%
-\contentsline {section}{\numberline {5.4}Analysis of Task Transferability}{58}{section.5.4}%
-\contentsline {subsection}{\numberline {5.4.1}Output Format Must Match Downstream Tasks}{58}{subsection.5.4.1}%
-\contentsline {subsection}{\numberline {5.4.2}Script-level Agentic Tasks Do NOT Generalize to Repo-level Tasks}{59}{subsection.5.4.2}%
-\contentsline {subsection}{\numberline {5.4.3}Task and Trajectory Complexity Matters}{59}{subsection.5.4.3}%
-\contentsline {subsection}{\numberline {5.4.4}Even Successful Trajectories of the Same Task Instances may have Different Impact}{60}{subsection.5.4.4}%
-\contentsline {subsection}{\numberline {5.4.5}Sampling Strategies Affects Effectiveness}{61}{subsection.5.4.5}%
-\contentsline {chapter}{\numberline {6}Discovering Effective Trajectory Behaviors for Training Coding Agents}{62}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Introduction}{62}{section.6.1}%
-\contentsline {section}{\numberline {6.2}Analysis Method: Discovering Influential Trajectory Behaviors}{65}{section.6.2}%
-\contentsline {subsection}{\numberline {6.2.1}\textsc {CATRadar}\xspace : Automatic Candidate Behavior Discovery}{65}{subsection.6.2.1}%
-\contentsline {subsection}{\numberline {6.2.2}Data Intervention Methods}{66}{subsection.6.2.2}%
-\contentsline {section}{\numberline {6.3}Analysis Results: What Behaviors Affect Coding Agent Training?}{68}{section.6.3}%
-\contentsline {subsection}{\numberline {6.3.1}\textsc {CATRadar}\xspace Discovers Diverse Candidates}{68}{subsection.6.3.1}%
-\contentsline {subsection}{\numberline {6.3.2}Trajectory-Level Features are Not Good Indicators of Training Effectiveness}{68}{subsection.6.3.2}%
-\contentsline {subsection}{\numberline {6.3.3}\textsc {CATRadar}\xspace Discovers Effective Problem-Solving Strategies}{70}{subsection.6.3.3}%
-\contentsline {subsection}{\numberline {6.3.4}Planning Steps have Different Effects on Different Models}{70}{subsection.6.3.4}%
-\contentsline {subsection}{\numberline {6.3.5}Verification Abilities Transfer from Simple Tasks to Complex Tasks}{71}{subsection.6.3.5}%
-\contentsline {subsection}{\numberline {6.3.6}Training on Reasoning Text Increases Trajectory Length}{72}{subsection.6.3.6}%
-\contentsline {section}{\numberline {6.4}Practical Utility of Our Discoveries}{73}{section.6.4}%
-\contentsline {subsection}{\numberline {6.4.1}Method 1: Behavior-Aware Data Selection}{73}{subsection.6.4.1}%
-\contentsline {subsection}{\numberline {6.4.2}Method 2: Adding Synthesized Agent Steps to Training Trajectories}{74}{subsection.6.4.2}%
-\contentsline {subsection}{\numberline {6.4.3}Method 3: Behavior-Conditioned Trajectory Generation}{75}{subsection.6.4.3}%
-\contentsline {section}{\numberline {6.5}Conclusions}{75}{section.6.5}%
+\contentsline {chapter}{\numberline {2}Literature Review}{4}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Coding Agent Overview}{4}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Benchmarks for Coding Agents}{4}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Coding Agent Infrastructure}{5}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}Training Paradigms for Coding Agent}{6}{subsection.2.1.3}%
+\contentsline {section}{\numberline {2.2}Scalable Coding Agent Post-Training}{6}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Coding Agent Pre-Training}{7}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Improving the High-level Planning Ability of Coding Agents}{8}{section.2.4}%
+\contentsline {part}{I\hspace {1em}Training Coding Agents with Scalable Synthetic Data}{10}{part.1}%
+\contentsline {chapter}{\numberline {3}Constructing Scalable Code Translation Training Data with Comparable Corpora and Multiple References}{12}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introduction}{12}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Methodology}{15}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Problem Formulation}{15}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Training on Comparable Corpora}{16}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Finetuning with Multiple References}{18}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}Results}{18}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Experimental Setup}{19}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Main results}{20}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Performance Analysis}{21}{subsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.3.4}Influence of Comparable Corpora}{22}{subsection.3.3.4}%
+\contentsline {subsection}{\numberline {3.3.5}Influence of Multiple References}{24}{subsection.3.3.5}%
+\contentsline {subsection}{\numberline {3.3.6}Hyper-parameter analysis}{25}{subsection.3.3.6}%
+\contentsline {subsection}{\numberline {3.3.7}Case Studies}{25}{subsection.3.3.7}%
+\contentsline {chapter}{\numberline {4}Constructing Scalable Coding Agent Training Environments with Sandbox Testing}{27}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Introduction}{27}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Methodology}{29}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Repository and Function Curation}{30}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Sandboxing: Key to Environment Setup}{30}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Test Generation}{32}{subsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.2.4}Quality Control and Filtering}{33}{subsection.4.2.4}%
+\contentsline {section}{\numberline {4.3}Resulting Datasets: \textsc {RepoST-Train}\xspace and \textsc {RepoST-Eval}\xspace }{34}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Quality Verification with Human Study}{35}{subsection.4.3.1}%
+\contentsline {section}{\numberline {4.4}Code Generation Training Experiments}{36}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Experimental Setup}{37}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Experimental Results}{38}{subsection.4.4.2}%
+\contentsline {section}{\numberline {4.5}Coding Agent Training Experiments}{39}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Experimental Setup}{39}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Experimental Results}{40}{subsection.4.5.2}%
+\contentsline {part}{II\hspace {1em}Understanding What Makes Coding Agent Training Data Effective}{42}{part.2}%
+\contentsline {chapter}{\numberline {5}Constructing Effective Synthetic Tasks for Training Coding Agents}{44}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Introduction}{44}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Methodology}{46}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Analysis of Coding Agent Task Transferability}{47}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Principles for Training Task Design}{49}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}\textsc {Hybrid-Gym}\xspace Tasks}{49}{subsection.5.2.3}%
+\contentsline {subsection}{\numberline {5.2.4}Verification of \textsc {Hybrid-Gym}\xspace Tasks}{51}{subsection.5.2.4}%
+\contentsline {section}{\numberline {5.3}Results}{52}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Experimental Setup}{52}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Main Results}{53}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.3.3}Detailed Results}{55}{subsection.5.3.3}%
+\contentsline {section}{\numberline {5.4}Analysis of Task Transferability}{56}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}Output Format Must Match Downstream Tasks}{56}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}Script-level Agentic Tasks Do NOT Generalize to Repo-level Tasks}{57}{subsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.4.3}Task and Trajectory Complexity Matters}{57}{subsection.5.4.3}%
+\contentsline {subsection}{\numberline {5.4.4}Even Successful Trajectories of the Same Task Instances may have Different Impact}{58}{subsection.5.4.4}%
+\contentsline {subsection}{\numberline {5.4.5}Sampling Strategies Affects Effectiveness}{59}{subsection.5.4.5}%
+\contentsline {chapter}{\numberline {6}Discovering Effective Trajectory Behaviors for Training Coding Agents}{60}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Introduction}{60}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Analysis Method: Discovering Influential Behaviors of Trajectories}{63}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}\textsc {CATRadar}\xspace : Automatic Candidate Behavior Discovery}{63}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Data Intervention Methods}{64}{subsection.6.2.2}%
+\contentsline {section}{\numberline {6.3}Candidate Behaviors Discovered by \textsc {CATRadar}\xspace }{65}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}\textsc {CATRadar}\xspace Discovers Diverse Candidates}{66}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}\textsc {CATRadar}\xspace Discovers Potentially Important Candidate Behaviors}{66}{subsection.6.3.2}%
+\contentsline {section}{\numberline {6.4}Discoveries: What Behaviors Affect Coding Agent Training?}{68}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Trajectory-Level Features are Not Good Indicators of Training Effectiveness}{68}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}\textsc {CATRadar}\xspace Discovers Effective Problem-Solving Strategies}{69}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Planning Steps have Different Effects on Different Models}{71}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Training on Reasoning Text Increases Trajectory Length}{72}{subsection.6.4.4}%
+\contentsline {section}{\numberline {6.5}Conclusions}{73}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Limitations and Potential Risks}{74}{section.6.6}%
 \contentsline {part}{III\hspace {1em}Training Auxiliary Models to Assist Coding Agents}{76}{part.3}%
 \contentsline {chapter}{\numberline {7}Improving Generator Factuality by Training a Critic Model}{78}{chapter.7}%
 \contentsline {section}{\numberline {7.1}Introduction}{78}{section.7.1}%
@@ -103,41 +100,39 @@
 \contentsline {subsection}{\numberline {8.3.5}Qualitative Analysis and Case Studies}{106}{subsection.8.3.5}%
 \contentsline {section}{\numberline {8.4}Conclusion and Future Works}{108}{section.8.4}%
 \contentsline {chapter}{\numberline {9}Conclusion}{110}{chapter.9}%
-\contentsline {part}{IV\hspace {1em}Appendices}{112}{part.4}%
-\contentsline {chapter}{\numberline {A}Appendix for Chapter \ref {chap:effective-analysis}}{113}{appendix.A}%
-\contentsline {section}{\numberline {A.1}Additional Related Work}{113}{section.A.1}%
-\contentsline {section}{\numberline {A.2}Experimental Setup}{113}{section.A.2}%
-\contentsline {section}{\numberline {A.3}Computation of Significance}{118}{section.A.3}%
-\contentsline {section}{\numberline {A.4}List of Candidate Behaviors}{118}{section.A.4}%
-\contentsline {section}{\numberline {A.5}Detailed Analysis Results}{118}{section.A.5}%
-\contentsline {subsection}{\numberline {A.5.1}Exploration Length is Not a Good Indicator of Training Effectiveness}{118}{subsection.A.5.1}%
-\contentsline {subsection}{\numberline {A.5.2}Strong Teacher Does Not Always Translate to Strong Student}{118}{subsection.A.5.2}%
-\contentsline {subsection}{\numberline {A.5.3}Non-Tool-Call Text Increases Trajectory Length}{119}{subsection.A.5.3}%
-\contentsline {section}{\numberline {A.6}Concrete Data Intervention Implementation for each Candidate Behavior}{119}{section.A.6}%
-\contentsline {subsection}{\numberline {A.6.1}Label Trajectories with the Presence of Repo-Exploration Strategies}{120}{subsection.A.6.1}%
-\contentsline {subsection}{\numberline {A.6.2}Prompt the Models to Adopt our Repo-Exploration Strategies}{121}{subsection.A.6.2}%
-\contentsline {subsection}{\numberline {A.6.3}Add Task-Tracker Steps to Training Trajectories}{122}{subsection.A.6.3}%
-\contentsline {subsection}{\numberline {A.6.4}Add Verification Steps to Training Trajectories}{122}{subsection.A.6.4}%
-\contentsline {subsection}{\numberline {A.6.5}Verbosity Experiments}{124}{subsection.A.6.5}%
-\contentsline {chapter}{\numberline {B}Appendix for Chapter \ref {chap:critique-training}}{126}{appendix.B}%
-\contentsline {section}{\numberline {B.1}Analyses on the Gap between Teacher and Student Critic Models}{126}{section.B.1}%
-\contentsline {section}{\numberline {B.2}Training and Inference Details}{126}{section.B.2}%
-\contentsline {subsection}{\numberline {B.2.1}Inference Details}{126}{subsection.B.2.1}%
-\contentsline {subsection}{\numberline {B.2.2}Training Details}{127}{subsection.B.2.2}%
-\contentsline {section}{\numberline {B.3}Method Preliminaries}{128}{section.B.3}%
-\contentsline {paragraph}{Division of labor.}{128}{section*.85}%
-\contentsline {paragraph}{Why high-level feedback.}{128}{section*.86}%
-\contentsline {paragraph}{Scaffold details.}{129}{section*.87}%
-\contentsline {section}{\numberline {B.4}Critic Prompts}{129}{section.B.4}%
-\contentsline {subsection}{\numberline {B.4.1}High-Level Prompt}{129}{subsection.B.4.1}%
-\contentsline {subsection}{\numberline {B.4.2}Detailed Prompt}{131}{subsection.B.4.2}%
-\contentsline {subsection}{\numberline {B.4.3}Budget-Aware Instructions}{134}{subsection.B.4.3}%
-\contentsline {section}{\numberline {B.5}Opus Teacher Prompt Ablation}{134}{section.B.5}%
-\contentsline {section}{\numberline {B.6}Inference Pricing}{134}{section.B.6}%
-\contentsline {section}{\numberline {B.7}Statistical Significance}{135}{section.B.7}%
-\contentsline {section}{\numberline {B.8}Qualitative Case Studies}{135}{section.B.8}%
-\contentsline {subsection}{\numberline {B.8.1}Untrained vs.\ trained critic on the same loop}{135}{subsection.B.8.1}%
-\contentsline {subsection}{\numberline {B.8.2}Routing around a dependency failure}{137}{subsection.B.8.2}%
-\contentsline {subsection}{\numberline {B.8.3}Backseat driving in the detailed teacher prompt}{137}{subsection.B.8.3}%
-\contentsline {subsection}{\numberline {B.8.4}Repeated demand on \texttt {django\_\_django-13012}}{138}{subsection.B.8.4}%
-\contentsline {chapter}{Bibliography}{140}{appendix*.91}%
+\contentsline {part}{IV\hspace {1em}Appendices}{111}{part.4}%
+\contentsline {chapter}{\numberline {A}Appendix for Chapter \ref {chap:effective-analysis}}{112}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Experimental Setup}{112}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Computation of Significance}{116}{section.A.2}%
+\contentsline {section}{\numberline {A.3}List of Candidate Behaviors}{116}{section.A.3}%
+\contentsline {section}{\numberline {A.4}Detailed Analysis Results}{116}{section.A.4}%
+\contentsline {subsection}{\numberline {A.4.1}Exploration Length is Not a Good Indicator of Trajectory Effectiveness}{116}{subsection.A.4.1}%
+\contentsline {subsection}{\numberline {A.4.2}Strong Teacher Does Not Always Translate to Strong Student}{116}{subsection.A.4.2}%
+\contentsline {subsection}{\numberline {A.4.3}Verification Abilities Transfer from Simple Tasks to Complex Tasks}{117}{subsection.A.4.3}%
+\contentsline {section}{\numberline {A.5}Concrete Data Intervention Implementation for each Candidate Behavior}{118}{section.A.5}%
+\contentsline {subsection}{\numberline {A.5.1}Label Trajectories with the Presence of Repo-Exploration Strategies}{118}{subsection.A.5.1}%
+\contentsline {subsection}{\numberline {A.5.2}Prompt the Models to Adopt our Repo-Exploration Strategies}{120}{subsection.A.5.2}%
+\contentsline {subsection}{\numberline {A.5.3}Add Task-Tracker Steps to Training Trajectories}{121}{subsection.A.5.3}%
+\contentsline {subsection}{\numberline {A.5.4}Verbosity Experiments}{121}{subsection.A.5.4}%
+\contentsline {chapter}{\numberline {B}Appendix for Chapter \ref {chap:critique-training}}{124}{appendix.B}%
+\contentsline {section}{\numberline {B.1}Analyses on the Gap between Teacher and Student Critic Models}{124}{section.B.1}%
+\contentsline {section}{\numberline {B.2}Training and Inference Details}{124}{section.B.2}%
+\contentsline {subsection}{\numberline {B.2.1}Inference Details}{124}{subsection.B.2.1}%
+\contentsline {subsection}{\numberline {B.2.2}Training Details}{125}{subsection.B.2.2}%
+\contentsline {section}{\numberline {B.3}Method Preliminaries}{126}{section.B.3}%
+\contentsline {paragraph}{Division of labor.}{126}{section*.83}%
+\contentsline {paragraph}{Why high-level feedback.}{126}{section*.84}%
+\contentsline {paragraph}{Scaffold details.}{127}{section*.85}%
+\contentsline {section}{\numberline {B.4}Critic Prompts}{127}{section.B.4}%
+\contentsline {subsection}{\numberline {B.4.1}High-Level Prompt}{127}{subsection.B.4.1}%
+\contentsline {subsection}{\numberline {B.4.2}Detailed Prompt}{129}{subsection.B.4.2}%
+\contentsline {subsection}{\numberline {B.4.3}Budget-Aware Instructions}{132}{subsection.B.4.3}%
+\contentsline {section}{\numberline {B.5}Opus Teacher Prompt Ablation}{132}{section.B.5}%
+\contentsline {section}{\numberline {B.6}Inference Pricing}{132}{section.B.6}%
+\contentsline {section}{\numberline {B.7}Statistical Significance}{133}{section.B.7}%
+\contentsline {section}{\numberline {B.8}Qualitative Case Studies}{133}{section.B.8}%
+\contentsline {subsection}{\numberline {B.8.1}Untrained vs.\ trained critic on the same loop}{133}{subsection.B.8.1}%
+\contentsline {subsection}{\numberline {B.8.2}Routing around a dependency failure}{135}{subsection.B.8.2}%
+\contentsline {subsection}{\numberline {B.8.3}Backseat driving in the detailed teacher prompt}{135}{subsection.B.8.3}%
+\contentsline {subsection}{\numberline {B.8.4}Repeated demand on \texttt {django\_\_django-13012}}{136}{subsection.B.8.4}%
+\contentsline {chapter}{Bibliography}{138}{appendix*.89}%

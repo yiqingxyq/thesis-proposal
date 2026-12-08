@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex main"] 1795664843 "main.aux" "main.bbl" "main" 1795835988 0
-  "./register.bib" 1792741567 171531 70aa272f4062f8edf2ca85f0b14f140c ""
+["bibtex main"] 1796718790 "main.aux" "main.bbl" "main" 1796718864 0
+  "./register.bib" 1796274295 173808 a5d523e6dc31b297040280d7b2ecfa30 ""
   "/usr/local/texlive/2023/texmf-dist/bibtex/bst/natbib/plainnat.bst" 1233624470 26816 ffe5423d2019860bad9f54bc402fac15 ""
-  "main.aux" 1795835988 141845 9c9b3518107e07286996f8061bb99edd "pdflatex"
+  "main.aux" 1796718864 141015 d7622d67269ca46e49af30492f2577b9 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1795835985 "/Users/veronicium/Downloads/thesis/main.tex" "main.pdf" "main" 1795835988 0
-  "/Users/veronicium/Downloads/thesis/main.tex" 1795835985 32996 31bba6e2159c203d3d75c69b6fc2687a ""
+["pdflatex"] 1796718862 "/Users/veronicium/Downloads/thesis/main.tex" "main.pdf" "main" 1796718864 0
+  "/Users/veronicium/Downloads/thesis/main.tex" 1796718861 32883 23bf734b177c5078d21799501acd3a79 ""
   "/usr/local/texlive/2023/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2023/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2023/texmf-dist/fonts/enc/dvips/tex-gyre/q-ec-sc.enc" 1529098226 2881 8e2aef9e38084b946e7656b60672fedb ""
@@ -324,16 +324,16 @@
   "RepoST_figs/scaling_law.pdf" 1776625320 19982 fe594a3f32225030a809053bc2b2f258 ""
   "cmuthesis.cls" 1776625320 7169 04d19da112fd077e5e7362d7c36cd821 ""
   "figs/proposal_intro.pdf" 1776625320 389811 cff02a68182a0882800ac348dc8bb3da ""
-  "main.aux" 1795835988 141845 9c9b3518107e07286996f8061bb99edd "pdflatex"
-  "main.bbl" 1795664843 75928 f280c3ab929f3ac60eae6bca869eb685 "bibtex main"
-  "main.lof" 1795835988 15634 94690888ec5fdfa9cc6e7cd301e4d4ae "pdflatex"
-  "main.lot" 1795835988 15341 a972e38f2e5d0149d8916fbf1009f3fb "pdflatex"
-  "main.out" 1795835988 35667 39e5f786472debfd4fcbecb471e1d88c "pdflatex"
-  "main.tex" 1795835985 32996 31bba6e2159c203d3d75c69b6fc2687a ""
-  "main.toc" 1795835988 14164 beab5f6ffa535ab569675305972a79a1 "pdflatex"
+  "main.aux" 1796718864 141015 d7622d67269ca46e49af30492f2577b9 "pdflatex"
+  "main.bbl" 1796718790 75929 bb4b48f8feb756f55a372df8add7e24f "bibtex main"
+  "main.lof" 1796718864 15615 0b035fb1cc98ff5562843dd4b4616182 "pdflatex"
+  "main.lot" 1796718864 15341 6ad00b3b45b730ecc1b48f0716ff6da6 "pdflatex"
+  "main.out" 1796718864 34193 9528b2024d04d7bd510a86917471701b "pdflatex"
+  "main.tex" 1796718861 32883 23bf734b177c5078d21799501acd3a79 ""
+  "main.toc" 1796718864 13662 d722b1307746de8653c287eba24678b3 "pdflatex"
   "packages.tex" 1793263907 7408 2ce5739f33e52116ee364debe2d9084f ""
-  "part_appendices.tex" 1794448720 61462 08074e63de8a86c99f8e077d7a6a6580 ""
-  "part_generalizability.tex" 1795750019 98067 0f109bb3a5004cf38822949283c44195 ""
+  "part_appendices.tex" 1796718305 61339 901e5270c6a521220a5ce05ad4b97ec3 ""
+  "part_generalizability.tex" 1796718403 97054 adc19a8a6ff4f8eeb8d5ee7000103b84 ""
   "part_scalability.tex" 1795661828 84184 8ba089e8b835b4d2f3cf9863e5fe881c ""
   "part_usage.tex" 1795749755 108914 21cb9feecf117894031f251aace62b72 ""
   (generated)

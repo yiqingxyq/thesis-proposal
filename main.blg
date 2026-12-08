@@ -5,42 +5,42 @@ The style file: plainnat.bst
 Database file #1: register.bib
 You've used 145 entries,
             2773 wiz_defined-function locations,
-            1290 strings with 55462 characters,
-and the built_in function-call counts, 140107 in all, are:
-= -- 10109
-> -- 17570
-< -- 39
-+ -- 5891
-- -- 5712
-* -- 14295
-:= -- 23339
-add.period$ -- 523
+            1288 strings with 55513 characters,
+and the built_in function-call counts, 140402 in all, are:
+= -- 10106
+> -- 17658
+< -- 38
++ -- 5921
+- -- 5742
+* -- 14337
+:= -- 23410
+add.period$ -- 522
 call.type$ -- 145
-change.case$ -- 2313
+change.case$ -- 2324
 chr.to.int$ -- 111
 cite$ -- 290
-duplicate$ -- 3008
-empty$ -- 5484
-format.name$ -- 5861
-if$ -- 27376
+duplicate$ -- 3009
+empty$ -- 5475
+format.name$ -- 5891
+if$ -- 27411
 int.to.chr$ -- 35
 int.to.str$ -- 1
-missing$ -- 70
+missing$ -- 72
 newline$ -- 796
-num.names$ -- 614
-pop$ -- 4967
+num.names$ -- 612
+pop$ -- 4989
 preamble$ -- 1
-purify$ -- 2168
+purify$ -- 2179
 quote$ -- 0
-skip$ -- 3845
+skip$ -- 3841
 stack$ -- 0
-substring$ -- 1018
-swap$ -- 462
-text.length$ -- 20
+substring$ -- 978
+swap$ -- 452
+text.length$ -- 19
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 1595
 warning$ -- 0
-while$ -- 501
+while$ -- 497
 width$ -- 0
-write$ -- 1948
+write$ -- 1945

@@ -1688,6 +1688,11 @@ INPUT ./CATRadar_figs/agent_behaviors/verbosity.pdf
 INPUT CATRadar_figs/agent_behaviors/verbosity.pdf
 INPUT ./CATRadar_figs/agent_behaviors/verbosity.pdf
 INPUT ./CATRadar_figs/agent_behaviors/verbosity.pdf
+INPUT ./CATRadar_figs/agent_behaviors/verbosity_text_only.pdf
+INPUT ./CATRadar_figs/agent_behaviors/verbosity_text_only.pdf
+INPUT CATRadar_figs/agent_behaviors/verbosity_text_only.pdf
+INPUT ./CATRadar_figs/agent_behaviors/verbosity_text_only.pdf
+INPUT ./CATRadar_figs/agent_behaviors/verbosity_text_only.pdf
 INPUT ./part_usage.tex
 INPUT ./part_usage.tex
 INPUT ./part_usage.tex
@@ -1776,11 +1781,6 @@ INPUT CATRadar_figs/agent_behaviors/teacher_expo_len_student_acc.pdf
 INPUT ./CATRadar_figs/agent_behaviors/teacher_expo_len_student_acc.pdf
 INPUT ./CATRadar_figs/agent_behaviors/teacher_expo_len_student_acc.pdf
 INPUT /usr/local/texlive/2023/texmf-dist/fonts/tfm/jknappen/ec/ectt1095.tfm
-INPUT ./CATRadar_figs/agent_behaviors/verbosity_text_only.pdf
-INPUT ./CATRadar_figs/agent_behaviors/verbosity_text_only.pdf
-INPUT CATRadar_figs/agent_behaviors/verbosity_text_only.pdf
-INPUT ./CATRadar_figs/agent_behaviors/verbosity_text_only.pdf
-INPUT ./CATRadar_figs/agent_behaviors/verbosity_text_only.pdf
 INPUT ./Critic_figs/analysis_categorization.pdf
 INPUT ./Critic_figs/analysis_categorization.pdf
 INPUT Critic_figs/analysis_categorization.pdf

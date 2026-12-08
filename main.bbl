@@ -74,18 +74,17 @@ Weize Chen, Yusheng Su, Jingwei Zuo, Cheng Yang, Chenfei Yuan, Chi-Min Chan, Hey
 \newblock Agentverse: Facilitating multi-agent collaboration and exploring emergent behaviors, 2023.
 \newblock URL \url{https://arxiv.org/abs/2308.10848}.
 
-\bibitem[Chen et~al.(2024)Chen, Liu, Wang, Zhang, Liu, Lin, Chen, and Zhao]{chen2024agentflan}
-Zehui Chen, Kuikun Liu, Qiuchen Wang, Wenwei Zhang, Jiangning Liu, Dahua Lin, Kai Chen, and Feng Zhao.
-\newblock Agent-{FLAN}: Designing data and methods of effective agent tuning for large language models.
-\newblock In Lun-Wei Ku, Andre Martins, and Vivek Srikumar, editors, \emph{Findings of the Association for Computational Linguistics: ACL 2024}, pages 9354--9366, Bangkok, Thailand, August 2024. Association for Computational Linguistics.
-\newblock \doi{10.18653/v1/2024.findings-acl.557}.
-\newblock URL \url{https://aclanthology.org/2024.findings-acl.557/}.
-
 \bibitem[Chuang et~al.(2024)Chuang, Xie, Luo, Kim, Glass, and He]{DoLA}
 Yung-Sung Chuang, Yujia Xie, Hongyin Luo, Yoon Kim, James~R. Glass, and Pengcheng He.
 \newblock Dola: Decoding by contrasting layers improves factuality in large language models.
 \newblock In \emph{The Twelfth International Conference on Learning Representations}, 2024.
 \newblock URL \url{https://openreview.net/forum?id=Th6NyL07na}.
+
+\bibitem[Corr{\^e}a et~al.(2025)Corr{\^e}a, Pereira, and Seipp]{correa2025planning}
+Augusto~B. Corr{\^e}a, Andr{\'e}~G. Pereira, and Jendrik Seipp.
+\newblock The 2025 planning performance of frontier large language models.
+\newblock \emph{arXiv preprint arXiv:2511.09378}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2511.09378v1}.
 
 \bibitem[DeepSeek-AI and et~al.(2026)]{deepseekv4}
 DeepSeek-AI and Xu~et~al.
@@ -134,22 +133,22 @@ Zhangyin Feng, Daya Guo, Duyu Tang, Nan Duan, Xiaocheng Feng, Ming Gong, Linjun 
 \newblock \doi{10.18653/v1/2020.findings-emnlp.139}.
 \newblock URL \url{https://aclanthology.org/2020.findings-emnlp.139}.
 
-\bibitem[Gandhi et~al.(2025{\natexlab{a}})Gandhi, Chakravarthy, Singh, Lile, and Goodman]{gandhi2025cognitive}
-Kanishk Gandhi, Ayush Chakravarthy, Anikait Singh, Nathan Lile, and Noah~D. Goodman.
-\newblock Cognitive behaviors that enable self-improving reasoners, or, four habits of highly effective stars, 2025{\natexlab{a}}.
-\newblock URL \url{https://arxiv.org/abs/2503.01307}.
-
-\bibitem[Gandhi et~al.(2025{\natexlab{b}})Gandhi, Naik, Xie, and Rose]{strong-weak}
+\bibitem[Gandhi et~al.(2025{\natexlab{a}})Gandhi, Naik, Xie, and Rose]{strong-weak}
 Shubham Gandhi, Atharva Naik, Yiqing Xie, and Carolyn Rose.
 \newblock An empirical study on strong-weak model collaboration for repo-level code generation.
-\newblock In Christos Christodoulopoulos, Tanmoy Chakraborty, Carolyn Rose, and Violet Peng, editors, \emph{Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing}, pages 20667--20686, Suzhou, China, November 2025{\natexlab{b}}. Association for Computational Linguistics.
+\newblock In Christos Christodoulopoulos, Tanmoy Chakraborty, Carolyn Rose, and Violet Peng, editors, \emph{Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing}, pages 20667--20686, Suzhou, China, November 2025{\natexlab{a}}. Association for Computational Linguistics.
 \newblock \doi{10.18653/v1/2025.emnlp-main.1043}.
 \newblock URL \url{https://aclanthology.org/2025.emnlp-main.1043/}.
 
-\bibitem[Gandhi et~al.(2025{\natexlab{c}})Gandhi, Tsay, Ganhotra, Kate, and Rizk]{gandhi2025sweprm}
+\bibitem[Gandhi et~al.(2025{\natexlab{b}})Gandhi, Tsay, Ganhotra, Kate, and Rizk]{gandhi2025sweprm}
 Shubham Gandhi, Jason Tsay, Jatin Ganhotra, Kiran Kate, and Yara Rizk.
-\newblock When agents go astray: Course-correcting swe agents with prms, 2025{\natexlab{c}}.
+\newblock When agents go astray: Course-correcting swe agents with prms, 2025{\natexlab{b}}.
 \newblock URL \url{https://arxiv.org/abs/2509.02360}.
+
+\bibitem[Gandhi* et~al.(2026)Gandhi*, Xie*†, Naik, Zhu, and Rose]{steer}
+Shubham Gandhi*, Yiqing Xie*†, Atharva Naik, Ruichen Zhu, and Carolyn Rose.
+\newblock Steer, don't solve: Training small critic models for large code agents.
+\newblock In \emph{Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing}, 2026.
 
 \bibitem[Gekhman et~al.(2024)Gekhman, Yona, Aharoni, Eyal, Feder, Reichart, and Herzig]{finetuning-on-new}
 Zorik Gekhman, Gal Yona, Roee Aharoni, Matan Eyal, Amir Feder, Roi Reichart, and Jonathan Herzig.
@@ -251,11 +250,6 @@ Carlos~E Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press
 \newblock In \emph{The Twelfth International Conference on Learning Representations}, 2024{\natexlab{b}}.
 \newblock URL \url{https://openreview.net/forum?id=VTF8yNQM66}.
 
-\bibitem[Jin et~al.(2026)Jin, Paladugu, and Xiong]{beneficial-reasoning}
-Jiahe Jin, Abhijay Paladugu, and Chenyan Xiong.
-\newblock Beneficial reasoning behaviors in agentic search and effective post-training to obtain them, 2026.
-\newblock URL \url{https://arxiv.org/abs/2510.06534}.
-
 \bibitem[Kang et~al.(2024{\natexlab{a}})Kang, Ni, and Yao]{EVER}
 Haoqiang Kang, Juntong Ni, and Huaxiu Yao.
 \newblock Ever: Mitigating hallucination in large language models through real-time verification and rectification, 2024{\natexlab{a}}.
@@ -276,6 +270,13 @@ Seungone Kim, Jamin Shin, Yejin Cho, Joel Jang, Shayne Longpre, Hwaran Lee, Sang
 \newblock In \emph{The Twelfth International Conference on Learning Representations}, 2024.
 \newblock URL \url{https://openreview.net/forum?id=8euJaTveKw}.
 
+\bibitem[Kwa et~al.(2025)Kwa, West, Becker, Deng, Garcia, Hasin, Jawhar, Kinniment, Rush, Von~Arx, Bloom, Broadley, Du, Goodrich, Jurkovic, Miles, Nix, Lin, Parikh, Rein, Sato, Wijk, Ziegler, Barnes, and Chan]{kwa2025measuring}
+Thomas Kwa, Ben West, Joel Becker, Amy Deng, Katharyn Garcia, Max Hasin, Sami Jawhar, Megan Kinniment, Nate Rush, Sydney Von~Arx, Ryan Bloom, Thomas Broadley, Haoxing Du, Brian Goodrich, Nikola Jurkovic, Luke Miles, Seraphina Nix, Tao Lin, Neev Parikh, David Rein, Lucas Jun~Koba Sato, Hjalmar Wijk, Daniel Ziegler, Elizabeth Barnes, and Lawrence Chan.
+\newblock Measuring ai ability to complete long software tasks.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2025.
+\newblock \doi{10.52202/085713-3086}.
+\newblock URL \url{https://arxiv.org/abs/2503.14499}.
+
 \bibitem[Lachaux et~al.(2021)Lachaux, Roziere, Szafraniec, and Lample]{dobf}
 Marieanne Lachaux, Baptiste Roziere, Marc Szafraniec, and Guillaume Lample.
 \newblock {DOBF}: A deobfuscation pre-training objective for programming languages.
@@ -285,11 +286,6 @@ Marieanne Lachaux, Baptiste Roziere, Marc Szafraniec, and Guillaume Lample.
 Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich K\"{u}ttler, Mike Lewis, Wen-tau Yih, Tim Rockt\"{a}schel, Sebastian Riedel, and Douwe Kiela.
 \newblock Retrieval-augmented generation for knowledge-intensive nlp tasks.
 \newblock In \emph{Proceedings of the 34th International Conference on Neural Information Processing Systems}, NIPS '20, 2020.
-
-\bibitem[Li et~al.(2025)Li, Cao, Griggs, Liu, Mo, Tang, Hegde, Hakhamaneshi, Patil, Zaharia, Gonzalez, and Stoica]{li2025structure}
-Dacheng Li, Shiyi Cao, Tyler Griggs, Shu Liu, Xiangxi Mo, Eric Tang, Sumanth Hegde, Kourosh Hakhamaneshi, Shishir~G. Patil, Matei Zaharia, Joseph~E. Gonzalez, and Ion Stoica.
-\newblock Llms can easily learn to reason from demonstrations structure, not content, is what matters!, 2025.
-\newblock URL \url{https://arxiv.org/abs/2502.07374}.
 
 \bibitem[Li et~al.(2024{\natexlab{a}})Li, Li, Zhang, Zhao, Dong, Jin, Li, Huang, and Li]{evocodebench}
 Jia Li, Ge~Li, Xuanming Zhang, Yunfei Zhao, Yihong Dong, Zhi Jin, Binhua Li, Fei Huang, and Yongbin Li.
@@ -677,6 +673,10 @@ Yiqing Xie, Emmy Liu, Gaokai Zhang, Nachiket Kotalwar, Shubham Gandhi, Sathwik A
 Yiqing Xie, Emmy Liu, Gaokai Zhang, Nachiket Kotalwar, Shubham Gandhi, Sathwik Acharya, Xingyao Wang, Carolyn Rose, Graham Neubig, and Daniel Fried.
 \newblock Hybrid-gym: Training coding agents to generalize across tasks, 2026{\natexlab{b}}.
 \newblock URL \url{https://arxiv.org/abs/2602.16819}.
+
+\bibitem[Xie et~al.(2026{\natexlab{c}})Xie, Zhang, Wang, Roth, Fried, and Rose]{catradar}
+Yiqing Xie, Gaokai Zhang, Xingyao Wang, Dan Roth, Daniel Fried, and Carolyn Rose.
+\newblock Successful rollouts are not equal: Discovering influential behaviors for training coding agents, 2026{\natexlab{c}}.
 
 \bibitem[Xu et~al.(2024)Xu, Zhu, Zhao, Pan, Li, and Wang]{self-bias}
 Wenda Xu, Guanglei Zhu, Xuandong Zhao, Liangming Pan, Lei Li, and William~Yang Wang.
